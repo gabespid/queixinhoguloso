@@ -6,10 +6,18 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabespid/queixinhoguloso.git"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gabespid/queixinhoguloso/issues"
+  },
+  "homepage": "https://github.com/gabespid/queixinhoguloso#readme",
   "dependencies": {
     "express": "^5.3.0"
   }
